@@ -26,7 +26,7 @@ jobs:
           fetch-depth: 0
 
       - name: Ejecutar Nemesis Security Auditor
-        uses: glastor-dev/nemesis@master
+        uses: glastor-core/nemesis@main
         continue-on-error: true
         with:
           diff-mode: ${{ github.event_name == 'pull_request' }}

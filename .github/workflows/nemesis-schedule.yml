@@ -21,7 +21,7 @@ jobs:
 
       - name: Ejecutar Auditoría Completa con Nemesis
         id: nemesis
-        uses: glastor-dev/nemesis@master
+        uses: glastor-core/nemesis@main
         with:
           diff-mode: false
           scan-secrets: true

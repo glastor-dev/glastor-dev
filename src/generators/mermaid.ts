@@ -64,7 +64,7 @@ export async function generateMermaidGraph(
   if (edges.size === 0) return "";
 
   const lines = ["```mermaid", `graph ${direction}`];
-  for (const [id, label] of nodes.entries()) {
+  for (const [id, label] of [...nodes.entries()].sort(([a], [b]) => a.localeCompare(b))) {
     lines.push(`    ${id}["${label}"]`);
   }
   for (const edge of [...edges].sort()) {
